@@ -1,5 +1,3 @@
-Welcome to the Havacilik wiki!
-Havacılıkta Dijital Dönüşümün Anahtarı: AMOS Yazılımının Yeri ve Önemi
 
 Giriş:
 
